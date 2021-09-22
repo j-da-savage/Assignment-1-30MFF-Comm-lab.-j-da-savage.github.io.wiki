@@ -14,5 +14,6 @@ _**Reflection/Evaluation**_
 
 All in all, I would say that I am on one hand very glad that I was able to create a website for the first time, and on my own, using knowledge I gained in my classes. But on the other hand, I am not completely satisfied with the outcome because I believe that there are a lot of things that could've been better. And, I hope that I could one day re-create this website, and have it look exactly like my wireframe, since I'd have all the skills needed to do so.
 
-_Thank you for coming to my Ted Talk._ -Jannah Mokhtar
+_Thank you for coming to my Ted Talk._ 
+-Jannah Mokhtar
 
